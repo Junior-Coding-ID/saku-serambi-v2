@@ -1,0 +1,155 @@
+{
+  "shots": [
+    {
+      "file": "01-home.png",
+      "route": "#home",
+      "size": {
+        "width": 1280,
+        "height": 960
+      },
+      "metrics": {
+        "sw": 1280,
+        "sh": 960,
+        "iw": 1280,
+        "ih": 960
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "externalRequests": []
+    },
+    {
+      "file": "02-plan.png",
+      "route": "#plan",
+      "size": {
+        "width": 1280,
+        "height": 960
+      },
+      "metrics": {
+        "sw": 1280,
+        "sh": 960,
+        "iw": 1280,
+        "ih": 960
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "externalRequests": []
+    },
+    {
+      "file": "03-activity.png",
+      "route": "#activity",
+      "size": {
+        "width": 1280,
+        "height": 960
+      },
+      "metrics": {
+        "sw": 1280,
+        "sh": 960,
+        "iw": 1280,
+        "ih": 960
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "externalRequests": []
+    },
+    {
+      "file": "04-mobile-review.png",
+      "route": "#review",
+      "size": {
+        "width": 420,
+        "height": 920
+      },
+      "metrics": {
+        "sw": 420,
+        "sh": 920,
+        "iw": 420,
+        "ih": 920
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "externalRequests": []
+    }
+  ],
+  "t15": [
+    {
+      "width": 320,
+      "sw": 320,
+      "iw": 320,
+      "nav": true,
+      "top": true,
+      "consoleErrors": []
+    },
+    {
+      "width": 360,
+      "sw": 360,
+      "iw": 360,
+      "nav": true,
+      "top": true,
+      "consoleErrors": []
+    },
+    {
+      "width": 390,
+      "sw": 390,
+      "iw": 390,
+      "nav": true,
+      "top": true,
+      "consoleErrors": []
+    },
+    {
+      "width": 420,
+      "sw": 420,
+      "iw": 420,
+      "nav": true,
+      "top": true,
+      "consoleErrors": []
+    }
+  ],
+  "t02": {
+    "results": {
+      "#home": true,
+      "#plan": true,
+      "#activity": true,
+      "#review": true
+    },
+    "consoleErrors": [],
+    "failedRequests": []
+  },
+  "contrast": [
+    {
+      "name": "body",
+      "fg": "rgb(31, 45, 40)",
+      "bg": "rgb(247, 244, 236)",
+      "ratio": 13.05
+    },
+    {
+      "name": "muted",
+      "fg": "rgb(85, 99, 95)",
+      "bg": "rgb(247, 244, 236)",
+      "ratio": 5.73
+    },
+    {
+      "name": "heroText",
+      "fg": "rgb(247, 244, 236)",
+      "bg": "rgb(33, 76, 63)",
+      "ratio": 8.8
+    },
+    {
+      "name": "heroLabel",
+      "fg": "rgb(207, 224, 214)",
+      "bg": "rgb(33, 76, 63)",
+      "ratio": 7.04
+    },
+    {
+      "name": "primaryBtn",
+      "fg": "rgb(247, 244, 236)",
+      "bg": "rgb(33, 76, 63)",
+      "ratio": 8.8
+    },
+    {
+      "name": "cardMuted",
+      "fg": "rgb(85, 99, 95)",
+      "bg": "rgb(255, 253, 248)",
+      "ratio": 6.19
+    }
+  ],
+  "failures": []
+}
